@@ -1,0 +1,9 @@
+{
+  "name": "siteforge-611c0zbx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "接口好久开会开会开会开会开会",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
